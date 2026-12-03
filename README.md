@@ -30,7 +30,8 @@ This project compares three local models as automated judges against GPT-4 refer
   Example: an answer that clearly lacks empathy got 1/5 in the reference but 3/5 from Llama 2 and Llama 3.1,
   even though both models noticed the missing empathy in their reasoning.
 
-
+![Gemma 4 results](results/results_Gemma_4_12B_Criteria_Rubric.png)
+![Score distribution](results/global_positivity_bias_boxplot.png)
 
 ## How to run
 
@@ -51,6 +52,7 @@ Results and plots are written to `results/`. A different server address can be s
 
 - Small sample (50 cases) and a single prompt design.
 - The discrete 1–5 scale limits how finely judges can distinguish answers.
+- The reference scores come from GPT-4, not from human annotators. This measures agreement with a strong reference model, not with humans.
 
 ## Data and license
 
