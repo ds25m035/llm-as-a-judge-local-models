@@ -207,7 +207,7 @@ if not df_plot.empty and len(df_plot) > 2:
     sns.regplot(x="human_score", y=target_score_col, data=df_plot, ax=axes[0], 
                 x_jitter=0.1, scatter_kws={"s": 100, "alpha": 0.7}, line_kws={"color": "red"})
     axes[0].set_title(f"{CURRENT_MODEL_NAME} ({PROMPT_VERSION})\nAlignment (Spearman r = {spearman_corr:.2f})")
-    axes[0].set_xlabel("Expert Ground Truth Score")
+    axes[0].set_xlabel("GPT-4 Reference Score")
     axes[0].set_ylabel("AI Judge Score")
     axes[0].set_xlim(0.5, 5.5)
     axes[0].set_ylim(0.5, 5.5)
