@@ -104,7 +104,7 @@ if not df_boxplot.empty:
     df_melted = df_boxplot.melt(var_name='Evaluator', value_name='Score')
     
     # Clean up names for the chart (e.g. "score_Llama_3_1_8B_Criteria_Rubric" -> "Llama_3_1_8B")
-    df_melted['Evaluator'] = df_melted['Evaluator'].apply(lambda x: x.replace("score_", "").replace(f"_{ai_score_columns[0].split('_')[-2]}_{ai_score_columns[0].split('_')[-1]}", "") if "score_" in x else "Human Expert")
+    df_melted['Evaluator'] = df_melted['Evaluator'].apply(lambda x: x.replace("score_", "").replace(f"_{ai_score_columns[0].split('_')[-2]}_{ai_score_columns[0].split('_')[-1]}", "") if "score_" in x else "GPT-4 Reference")
 
     # Create plot
     plt.figure(figsize=(10, 6))
